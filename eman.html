@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌟 Donate Uniforms for Kids 🌟</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Pacifico&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Roboto', sans-serif;
+            background: linear-gradient(135deg, #FFD3B5, #FFB5A7);
+            color: #333;
+            overflow-x: hidden;
+        }
+
+        header {
+            background-color: #FF6B6B;
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+            font-family: 'Pacifico', cursive;
+            font-size: 3em;
+            box-shadow: 0 6px 10px rgba(0,0,0,0.2);
+            position: relative;
+        }
+
+        header::after {
+            content: "🎒👕✨";
+            display: block;
+            font-size: 1.2em;
+            margin-top: 5px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 12px 20px rgba(0,0,0,0.2);
+            text-align: center;
+        }
+
+        h2 {
+            color: #FF6B6B;
+            font-size: 2em;
+            margin-bottom: 20px;
+        }
+
+        .donation-form, .converter {
+            margin-top: 30px;
+        }
+
+        input, select, button {
+            width: 90%;
+            max-width: 400px;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 10px;
+            border: 1px solid #ccc;
+            font-size: 1em;
+            transition: transform 0.2s;
+        }
+
+        input:focus, select:focus {
+            outline: none;
+            border-color: #FF6B6B;
+            transform: scale(1.02);
+        }
+
+        button {
+            background-color: #FF6B6B;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+            transition: background 0.3s, transform 0.2s;
+        }
+
+        button:hover {
+            background-color: #FF4757;
+            transform: scale(1.05);
+        }
+
+        .converter-result {
+            margin-top: 20px;
+            font-weight: bold;
+            font-size: 1.3em;
+            color: #333;
+        }
+
+        .image-section {
+            margin: 30px 0;
+        }
+
+        .image-section img {
+            width: 200px;
+            margin: 10px;
+            border-radius: 20px;
+            box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+            transition: transform 0.3s;
+        }
+
+        .image-section img:hover {
+            transform: scale(1.1) rotate(-2deg);
+        }
+
+        footer {
+            text-align: center;
+            margin: 30px 0;
+            color: #555;
+            font-size: 1em;
+        }
+
+        /* Responsive */
+        @media(max-width:600px){
+            h2 {
+                font-size: 1.5em;
+            }
+            input, select, button {
+                width: 95%;
+            }
+            .image-section img {
+                width: 150px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>Donate Uniforms for Kids</header>
+
+    <div class="container">
+        <h2>🎁 Uniform Donation Form 🎁</h2>
+        <div class="donation-form">
+            <input type="text" id="donorName" placeholder="👤 Your Name">
+            <input type="email" id="donorEmail" placeholder="📧 Your Email">
+            <input type="number" id="donationQty" placeholder="🧵 Number of Uniforms">
+            <button onclick="submitDonation()">💖 Donate Now 💖</button>
+        </div>
+
+        <h2>💰 Currency Converter 💰</h2>
+        <div class="converter">
+            <input type="number" id="amount" placeholder="💵 Enter Amount">
+            <select id="fromCurrency">
+                <option value="USD">USD 💵</option>
+                <option value="EUR">EUR 💶</option>
+                <option value="INR">INR ₹</option>
+            </select>
+            <select id="toCurrency">
+                <option value="USD">USD 💵</option>
+                <option value="EUR">EUR 💶</option>
+                <option value="INR">INR ₹</option>
+            </select>
+            <button onclick="convertCurrency()">🔄 Convert</button>
+            <div class="converter-result" id="result"></div>
+        </div>
+
+        <div class="image-section">
+            <h2>👕 Kids in Uniforms 👕</h2>
+            <img src="https://images.unsplash.com/photo-1590608897129-79f0e3d4f5f1?auto=format&fit=crop&w=400&q=80" alt="Kids Uniform 1">
+            <img src="https://images.unsplash.com/photo-1615477012401-4fbc1bff80d0?auto=format&fit=crop&w=400&q=80" alt="Kids Uniform 2">
+            <img src="https://images.unsplash.com/photo-1600880
